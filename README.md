@@ -200,8 +200,9 @@ cargo xwin build --release --target x86_64-pc-windows-msvc    # exe を作る
 
 Windows で直に作るなら、rustup と Visual Studio の Build Tools (C++ のツール) を入れて `cargo build --release`。
 
-「使い方」の図 (`docs/images/usage-*.svg`) は `docs/images/make_usage_svgs.py` で作る。文言や配置を直すときは
-SVG ではなく script を直し、devShell の中で `python3 docs/images/make_usage_svgs.py` を流して作り直す。
+「使い方」の図 (`docs/images/usage-*.svg`) は Go のツール (`go tool make-usage-svgs`) で作る。文言や配置を直すときは
+SVG を手で直さず `internal/usagesvg` を直し、`go tool make-usage-svgs` で作り直す (差分が無いかは
+`go tool make-usage-svgs --check` で確かめられる。Go と lint の版は `mise.toml` に固定してある)。
 
 ## Release の出し方
 

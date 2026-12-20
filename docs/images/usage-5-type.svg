@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="660" viewBox="0 0 920 660" role="img" aria-labelledby="title desc">
-<!-- docs/images/make_usage_svgs.py で作った。直すときは script を直して作り直す -->
+<!-- go tool make-usage-svgs で作った。直すときは internal/usagesvg を直して作り直す -->
 <title id="title">クリップボードを打つ</title>
 <desc id="desc">「クリップボードを打つ」を押すと、0.5 秒ほど置いてから vm01 のパスワードの欄に 1 文字ずつ打ち込まれ、type-clipboard には「打っています n / 60」と進み具合だけが出る。打ち終わると「60 文字を打ちました」と出る。</desc>
 <style>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="660" viewBox="0 0 920 660" role="img" aria-labelledby="title desc">
-<!-- docs/images/make_usage_svgs.py で作った。直すときは script を直して作り直す -->
+<!-- go tool make-usage-svgs で作った。直すときは internal/usagesvg を直して作り直す -->
 <title id="title">type-clipboard を起こした直後</title>
 <desc id="desc">type-clipboard を起こした直後の画面。メモ帳・ブラウザの VNC のコンソール (vm02)・仮想マシン接続 (vm01) の窓の右に、type-clipboard の窓が出る。打つ先はまだ無く、プレビューの欄は空のまま。</desc>
 <style>

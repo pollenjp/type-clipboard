@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="660" viewBox="0 0 920 660" role="img" aria-labelledby="title desc">
-<!-- docs/images/make_usage_svgs.py で作った。直すときは script を直して作り直す -->
+<!-- go tool make-usage-svgs で作った。直すときは internal/usagesvg を直して作り直す -->
 <title id="title">打ち終わったら Enter を押す</title>
 <desc id="desc">打ち終わった後、利用者が Enter を押すと vm01 にサインインする。type-clipboard は Enter を押さない。</desc>
 <style>
