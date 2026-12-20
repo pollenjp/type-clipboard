@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="660" viewBox="0 0 920 660" role="img" aria-labelledby="title desc">
-<!-- docs/images/make_usage_svgs.py で作った。直すときは script を直して作り直す -->
+<!-- go tool make-usage-svgs で作った。直すときは internal/usagesvg を直して作り直す -->
 <title id="title">パスワードの欄を出してコピーする</title>
 <desc id="desc">vm01 のパスワードの欄をクリックすると、プレビューにも欄の様子が映る。パスワード管理アプリでコピーすると、type-clipboard には「クリップボード: 60 文字」と文字数だけが出る。</desc>
 <style>

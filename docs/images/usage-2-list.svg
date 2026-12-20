@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="660" viewBox="0 0 920 660" role="img" aria-labelledby="title desc">
-<!-- docs/images/make_usage_svgs.py で作った。直すときは script を直して作り直す -->
+<!-- go tool make-usage-svgs で作った。直すときは internal/usagesvg を直して作り直す -->
 <title id="title">一覧で打つ先を選ぶ</title>
 <desc id="desc">一覧の行をなぞると、その窓が「候補」として橙の枠でプレビューに映り、画面の上でもその窓に橙の枠が付く。vm01 の行をクリックすると打つ先に決まり、プレビューの札が青の「打つ先」になる。</desc>
 <style>

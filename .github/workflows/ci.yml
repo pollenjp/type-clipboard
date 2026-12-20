@@ -38,6 +38,42 @@ jobs:
           path: target/release/type-clipboard.exe
           if-no-files-found: error
 
+  go-tools:
+    name: Go ツール (fmt・vet・test・lint・vuln・SVG 一致・Windows ビルド)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        with:
+          install_args: --locked
+          minimum_release_age: 7d
+      - name: gofmt
+        run: |
+          unformatted=$(gofmt -l .)
+          if [ -n "$unformatted" ]; then
+            echo "gofmt needed:"
+            echo "$unformatted"
+            exit 1
+          fi
+      - name: go vet
+        run: go vet ./...
+      - name: go test
+        run: go test ./...
+      - name: golangci-lint
+        run: golangci-lint run
+      - name: govulncheck
+        run: govulncheck ./...
+      - name: usage SVG 一致確認
+        run: go tool make-usage-svgs --check
+      - name: Windows 向け純 Go クロスビルド
+        env:
+          GOOS: windows
+          GOARCH: amd64
+          CGO_ENABLED: "0"
+        run: go build ./...
+
   lock-age:
     name: flake.lock の猶予 (公開から 7 日)
     runs-on: ubuntu-latest
