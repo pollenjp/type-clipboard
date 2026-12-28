@@ -82,6 +82,10 @@ jobs:
         with:
           persist-credentials: false
       - uses: DeterminateSystems/nix-installer-action@3138316df39ed29be04236d7ffc686fa525866aa # v23
+        # OTLP と診断バッチの外部テレメトリ送信を遮断する (with での空指定は action.yml の default で上書きされるため env で指定)
+        env:
+          OTEL_SDK_DISABLED: "true"
+          INPUT_DIAGNOSTIC-ENDPOINT: ""
       - name: flake.lock の pin が出たばかりの revision でないか
         run: nix run 'github:pollenjp/dotfiles?dir=nix#flake-lock-age' -- check
         env:
